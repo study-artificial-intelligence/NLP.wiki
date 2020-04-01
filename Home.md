@@ -5,7 +5,7 @@
   * [Semantic Analysis (의미 분석)](#semantic-analysis--------)
   * [Pragmatic Analysis (화용 분석)](#pragmatic-analysis--------)
   * [(Analysis result)](#-analysis-result-)
-- [Useful site](#useful-site)
+- [Useful API](#useful-site)
   * [Detect & translate language](#detect---translate-language)
-
+- [Useful Dataset](#useful-dataset)
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
