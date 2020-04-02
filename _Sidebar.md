@@ -6,6 +6,7 @@
   - [의미 분석](https://github.com/study-artificial-intelligence/NLP/wiki/의미-분석)
   - [화용 분석](https://github.com/study-artificial-intelligence/NLP/wiki/화용-분석)
   - (분석 결과)
+- [참고 사이트](https://github.com/study-artificial-intelligence/NLP/wiki/참고-사이트)
 ## English
 - NLP Analysis Stage
   - (Natural language sentence)
