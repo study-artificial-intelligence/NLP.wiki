@@ -16,7 +16,7 @@
   - [Pragmatic Analysis](https://github.com/study-artificial-intelligence/NLP/wiki/pragmatic-analysis)
   - (Analysis result)
 ## Useful API
-  - [Detect & translate language](https://github.com/study-artificial-intelligence/NLP/wiki/Detect & translate language)
+  - [Detect & translate language](https://github.com/study-artificial-intelligence/NLP/wiki/Detect-&-translate-language)
 ## Useful Dataset
   - [Korean](https://github.com/study-artificial-intelligence/NLP/wiki/korean)
   - [English](https://github.com/study-artificial-intelligence/NLP/wiki/english)
