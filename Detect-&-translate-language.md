@@ -35,3 +35,8 @@
 
 ## [pypapago](https://github.com/Beomi/pypapago)
 * Unofficial
+* Install: ```pip install -U pypapago```
+* Languages
+  ```
+  ko, en, ja, zh-CN, zh-TW, es, fr, vi, th, id
+  ```
