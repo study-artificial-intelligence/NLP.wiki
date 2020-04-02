@@ -1,4 +1,4 @@
-### 1. [langdetect](https://pypi.org/project/langdetect/)<br>
+## [langdetect](https://pypi.org/project/langdetect/)<br>
   * Install: ```pip install langdetect```
   * Languages: supports 55 languages [(ISO 639-1 codes)](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
     ```
@@ -29,3 +29,9 @@
     from langdetect import DetectorFactory
     DetectorFactory.seed = 0
     ```
+
+
+<br><br><br>
+
+## [pypapago](https://github.com/Beomi/pypapago)
+* Unofficial
