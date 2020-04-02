@@ -20,5 +20,4 @@
 
 <br><br><br>
 ## Reference
-https://m.blog.naver.com/PostView.nhn?blogId=st004329&logNo=220860435393&proxyReferer=https%3A%2F%2Fwww.google.com%2F
-
+* [네이버블로그_[형태론] 형태소 :: 정의, 종류, 형태소 분석](https://m.blog.naver.com/PostView.nhn?blogId=st004329&logNo=220860435393&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
