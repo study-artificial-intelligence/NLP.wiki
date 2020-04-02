@@ -1,4 +1,4 @@
-## [Korean](#korean)
+## Korean
 - [NLP Analysis Stage](#nlp-analysis-stage)
   - [(자연 언어 문장)](#-자연-연어-문장-)
   - [형태소 분석](#형태소-분석)
@@ -6,7 +6,7 @@
   - [의미 분석](#의미-분석)
   - [화용 분석](#화용-분석)
   - [(분석 결과)](#-분석-결과-)
-## [English](#english)
+## English
 - [NLP Analysis Stage](#nlp-analysis-stage)
   - [(Natural language sentence)](#-natural-language-sentence-)
   - [Morpheme Analysis](#morpheme-analysis)
@@ -14,8 +14,8 @@
   - [Semantic Analysis](#semantic-analysis)
   - [Pragmatic Analysis](#pragmatic-analysis)
   - [(Analysis result)](#-analysis-result-)
-## [Useful API](#useful-api)
+## Useful API
   - [Detect & translate language](#detect---translate-language)
-## [Useful Dataset](#useful-dataset)
+## Useful Dataset
   - [Korean](#korean)
   - [English](#english)
