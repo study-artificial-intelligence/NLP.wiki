@@ -1,6 +1,6 @@
 ## [Korean](#korean)
 - [NLP Analysis Stage](#nlp-analysis-stage)
-  - [(Natural language sentence)](#-natural-language-sentence-)
+  - [자연 언어 문장](#자연-연어-문장)
   - [형태소 분석](#morpheme-analysis---------)
   - [구문 분석](#syntax-analysis--------)
   - [의미 분석](#semantic-analysis--------)
